@@ -1,4 +1,3 @@
-![](http://i.imgur.com/oII0TCr.png =250x)
 
 A. Define your in page ad placements
 ID: this will be used to identify 
@@ -65,3 +64,6 @@ D. Set a timer to control how long your page would wait for prebid responses bef
             }
         }, prebid.pageTimeout
     );
+
+
+![](http://i.imgur.com/oII0TCr.png =250x)
