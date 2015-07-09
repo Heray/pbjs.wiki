@@ -1,3 +1,4 @@
+![](http://i.imgur.com/oII0TCr.png)
 
 A. Define your in page ad placements
 ID: this will be used to identify 
