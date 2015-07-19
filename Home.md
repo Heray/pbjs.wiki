@@ -1,6 +1,6 @@
 
 A. Define your in page ad placements
-ID: this will be used to identify 
+ID: this will be used to identif
 Sizes: so that 
 
     {
